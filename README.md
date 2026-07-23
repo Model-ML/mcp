@@ -30,6 +30,8 @@ Dynamic Client Registration is supported, so most clients can connect without ma
 
 If your organization uses Model ML through a managed workspace, an administrator may add this connector for everyone.
 
+Step-by-step instructions for ChatGPT and Claude, including workspace admin setup, are in [docs/connect-chatgpt-and-claude.md](docs/connect-chatgpt-and-claude.md).
+
 ## Tools
 
 The server exposes a small, focused set of tools.
