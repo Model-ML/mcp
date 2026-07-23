@@ -6,7 +6,7 @@ Once connected, you can ask Model ML questions directly from your chat client, f
 
 ## What you need
 
-- A Model ML account in your organization. The connector uses your own Model ML identity: you sign in with the same account you use for the Model ML web app, and you can only see and do what you can already do in Model ML.
+- Your Model ML sign-in. Model ML has already provisioned accounts for your organization; when the connector asks you to sign in, use your usual Model ML credentials. If you cannot sign in, contact your Model ML representative.
 - The endpoint URL:
 
   ```
